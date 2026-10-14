@@ -206,10 +206,6 @@ Recommended 5-7 minute presentation flow:
 6. Open one backend file with the planning logic.
 7. Run `pylint` and briefly comment on the result.
 
-## Author
-
-Maxim
-
 ## Delivery checklist
 
 - repository with readable commit history
